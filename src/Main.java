@@ -8,7 +8,7 @@ import java.io.*;
 public class Main {
     public static void main(String[] args) {
 
-        while (true) {
+
 
             try {
 
@@ -74,6 +74,6 @@ public class Main {
             }
 
 
-        }
+
     }
 }
